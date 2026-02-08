@@ -1,0 +1,2 @@
+# project -2 ---Student Performance Analysis: An Exploratory Data Analysis (EDA) Approach---
+This project performs Exploratory Data Analysis (EDA) on a student performance dataset to understand how factors such as parental education and test preparation impact academic scores. The focus is on data understanding, feature engineering, visualization, and insight generation rather than machine learning
